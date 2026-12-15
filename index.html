@@ -83,11 +83,47 @@ section{scroll-margin-top:92px}.sectionhead{margin-bottom:25px}.sectionhead h2{f
 #daily .fact small,#daily .mini small,#brain .mini small{display:block;letter-spacing:.12em;font-size:.68rem;font-weight:800;color:var(--accent,#7865df);margin-bottom:10px}
 #daily .fact .btn,#daily .mini .btn,#brain .mini .btn{margin-top:12px}
 #daily #dailyAnswer,#brain #riddleAnswer{padding:12px 14px;border-radius:12px;background:var(--soft,rgba(120,101,223,.10));line-height:1.55}
+
+/* Curioza 4.5 — abstract subject design and working topic destinations */
+.category-card .card-art{background-image:none!important;background-size:auto!important;isolation:isolate}
+.science-card .card-art{background:radial-gradient(circle at 68% 32%,rgba(255,255,255,.82) 0 5%,transparent 5.5%),radial-gradient(circle at 68% 32%,transparent 0 23%,rgba(255,255,255,.48) 23.5% 24%,transparent 24.5%),linear-gradient(125deg,#d9d2ff,#bcecf0)!important}
+.history-card .card-art{background:repeating-linear-gradient(90deg,transparent 0 34px,rgba(255,255,255,.24) 35px 36px),linear-gradient(125deg,#f6dfc9,#e8d5ef)!important}
+.geography-card .card-art{background:radial-gradient(ellipse at 30% 65%,rgba(255,255,255,.5) 0 18%,transparent 18.5%),radial-gradient(ellipse at 76% 25%,rgba(255,255,255,.45) 0 13%,transparent 13.5%),linear-gradient(125deg,#bce9d9,#cbdcff)!important}
+.animals-card .card-art{background:radial-gradient(ellipse at 25% 80%,rgba(255,255,255,.42) 0 20%,transparent 20.5%),radial-gradient(ellipse at 80% 20%,rgba(255,255,255,.36) 0 17%,transparent 17.5%),linear-gradient(125deg,#f6dfc9,#d8d2f6)!important}
+.technology-card .card-art{background:linear-gradient(45deg,transparent 48%,rgba(255,255,255,.36) 49% 51%,transparent 52%),linear-gradient(-45deg,transparent 48%,rgba(255,255,255,.28) 49% 51%,transparent 52%),linear-gradient(125deg,#c9dcf8,#d9d0ff)!important}
+.mixed-card .card-art{background:radial-gradient(circle at 25% 30%,rgba(255,255,255,.55) 0 9%,transparent 9.5%),radial-gradient(circle at 75% 65%,rgba(255,255,255,.4) 0 14%,transparent 14.5%),linear-gradient(125deg,#efd6f0,#c9eee7)!important}
+.category-scene{background-image:none!important;background-size:auto!important;border-radius:30px;background-color:var(--panel);position:relative;isolation:isolate}
+.category-scene:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,rgba(255,255,255,.8) 0 2%,transparent 2.5%),radial-gradient(ellipse at 50% 50%,transparent 0 20%,rgba(255,255,255,.52) 20.3% 20.8%,transparent 21.1%),radial-gradient(ellipse at 50% 50%,transparent 0 34%,rgba(255,255,255,.34) 34.3% 34.8%,transparent 35.1%);transform:rotate(-18deg) scale(1.25);animation:abstractDrift 18s ease-in-out infinite alternate;pointer-events:none}
+.category-scene:after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,255,255,.18),transparent 52%,rgba(20,25,60,.08));pointer-events:none}
+.category-scene.science{background:radial-gradient(circle at 50% 48%,#b5e9f0,transparent 40%),linear-gradient(135deg,#d9d2ff,#b9c9f8)}
+.category-scene.history{background:repeating-linear-gradient(90deg,transparent 0 54px,rgba(255,255,255,.2) 55px 57px),linear-gradient(135deg,#f3d9bd,#e8cde4)}
+.category-scene.geography{background:radial-gradient(ellipse at 30% 55%,#a7d9c6 0 18%,transparent 18.5%),radial-gradient(ellipse at 70% 25%,#b8d7ef 0 21%,transparent 21.5%),linear-gradient(135deg,#d4f0e5,#c7d8f8)}
+.category-scene.animals{background:radial-gradient(ellipse at 25% 70%,rgba(255,255,255,.55) 0 18%,transparent 18.5%),radial-gradient(ellipse at 75% 28%,rgba(255,255,255,.4) 0 20%,transparent 20.5%),linear-gradient(135deg,#f4dfc8,#d9d0f0)}
+.category-scene.technology{background:linear-gradient(45deg,transparent 49%,rgba(255,255,255,.25) 49.5% 50.5%,transparent 51%),linear-gradient(-45deg,transparent 49%,rgba(255,255,255,.25) 49.5% 50.5%,transparent 51%),linear-gradient(135deg,#c9def8,#d7d0fa)}
+.category-scene.mixed{background:radial-gradient(circle at 25% 25%,rgba(255,255,255,.6) 0 7%,transparent 7.5%),radial-gradient(circle at 72% 68%,rgba(255,255,255,.5) 0 13%,transparent 13.5%),linear-gradient(135deg,#eed7ef,#c9eee5)}
+@keyframes abstractDrift{from{transform:rotate(-18deg) scale(1.2) translateX(-8px)}to{transform:rotate(18deg) scale(1.28) translateX(8px)}}
+.topic-pills{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.topic-pill{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:54px;padding:14px 16px;border:1px solid var(--line);border-radius:15px;background:var(--bg);color:var(--text);font:inherit;font-weight:650;text-align:left;cursor:pointer;transition:transform .18s,border-color .18s,background .18s}
+.topic-pill:after{content:'→';color:var(--purple);font-size:1.1rem}.topic-pill:hover,.topic-pill:focus-visible{transform:translateY(-2px);border-color:var(--purple);outline:none;background:var(--soft)}
+.topic-detail{margin-top:22px;padding:24px;border:1px solid color-mix(in srgb,var(--purple) 30%,var(--line));border-radius:20px;background:linear-gradient(135deg,var(--soft),var(--panel));animation:screenIn .2s ease both}
+.topic-detail .eyebrow{display:block;margin-bottom:8px}.topic-detail h3{font-size:1.45rem;margin:0 0 10px}.topic-detail p{line-height:1.7;color:var(--muted)}.topic-detail ul{padding-left:21px;line-height:1.8}.topic-detail .btn{margin-top:10px}
+@media(max-width:520px){.topic-pills{grid-template-columns:1fr}.topic-detail{padding:19px}}
+@media(prefers-reduced-motion:reduce){.category-scene:before{animation:none}}
+
+
+/* Curioza 4.6 — subject-centred learning spaces */
+.room-nav{display:flex;gap:9px;flex-wrap:wrap;margin:28px 0 16px;padding:8px;border:1px solid var(--line);border-radius:18px;background:var(--panel);position:sticky;top:76px;z-index:5;box-shadow:var(--shadow)}
+.room-tab{border:0;border-radius:12px;padding:12px 16px;background:transparent;color:var(--muted);font:inherit;font-weight:700;cursor:pointer}
+.room-tab.active{background:var(--soft);color:var(--text);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--purple) 35%,transparent)}
+.room-panel{padding:24px;border:1px solid var(--line);border-radius:22px;background:var(--panel);box-shadow:var(--shadow);margin-bottom:28px}
+.room-panel h2{margin:0 0 8px;font-size:1.5rem}.room-panel>p{color:var(--muted);line-height:1.65}
+.topic-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.practice-topic{display:flex;flex-direction:column;gap:6px;padding:17px;border-radius:14px;background:var(--soft);margin:18px 0}.practice-topic span{color:var(--muted);font-size:.92rem}
+@media(max-width:600px){.room-nav{top:68px;gap:5px}.room-tab{flex:1;padding:11px 8px;font-size:.86rem}.room-panel{padding:17px}}
 </style></head>
 <body>
 <header class="wrap nav" id="top">
 <a class="brand" href="#home" aria-label="Curioza home"><span class="logo"><svg viewBox="0 0 24 24" width="25" height="25" aria-hidden="true"><ellipse cx="12" cy="12" rx="9" ry="6" fill="none" stroke="white" stroke-width="2"/><circle cx="12" cy="12" r="3.5" fill="white"/><circle cx="12" cy="12" r="1.5" fill="#7457f5"/></svg></span><span>curioza</span></a>
-<nav class="navlinks" id="navlinks" aria-label="Main navigation"><a href="#home">Home</a><a href="#explore">Discover</a><a href="#daily">Daily curiosity</a><a href="#quiz">Quizzes</a><a href="#progress">My progress</a></nav>
+<nav class="navlinks" id="navlinks" aria-label="Main navigation"><a href="#home">Home</a><a href="#explore">Discover</a><a href="#daily">Daily curiosity</a><a href="#explore">Subject quizzes</a><a href="#progress">My progress</a></nav>
 <div class="navright"><button class="theme" id="themeBtn" type="button" aria-label="Change colour theme">☾ Theme</button><button class="menu" id="menuBtn" type="button" aria-label="Open navigation" aria-expanded="false">☰</button></div>
 </header>
 <main class="wrap" id="home">
@@ -95,7 +131,7 @@ section{scroll-margin-top:92px}.sectionhead{margin-bottom:25px}.sectionhead h2{f
 <span class="eyebrow"><span class="sparkle">✦</span> A universe of discovery</span>
 <h1 id="heroTitle">There is always <span class="gradient">more to discover.</span></h1>
 <p>Explore science, history, nature and the unexpected. Learn something new, test what you know, and follow whatever makes you curious.</p>
-<div class="hero-actions"><a class="btn" href="#explore">Start exploring <span aria-hidden="true">→</span></a><a class="btn secondary" href="#quiz">Take a quick quiz</a></div>
+<div class="hero-actions"><a class="btn" href="#explore">Start exploring <span aria-hidden="true">→</span></a><a class="btn secondary" href="#explore">Choose a subject</a></div>
 <div class="hero-note"><span class="note-dot"></span> Made for curious minds of every kind.</div>
 </div><div class="hero-art" aria-label="Curioza glowing portal illustration"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="portal"><span class="portal-pupil"></span></div><span class="art-star star-one">✦</span><span class="art-star star-two">✧</span><span class="art-star star-three">·</span><div class="art-caption">OPEN A NEW WORLD</div></div></section>
 <section id="explore" class="discover-section"><div class="sectionhead"><div><span class="eyebrow">Follow what fascinates you</span><h2>Where will curiosity take you?</h2><p>Choose a subject to open a new door of discovery.</p></div><input class="search" id="topicSearch" type="search" aria-label="Search topics" placeholder="Search a subject…"></div><div class="grid topic-grid" id="topicGrid">
@@ -125,7 +161,7 @@ section{scroll-margin-top:92px}.sectionhead{margin-bottom:25px}.sectionhead h2{f
 </article>
 </div></section>
 <section id="progress"><div class="sectionhead"><div><span class="eyebrow">Your curiosity journey</span><h2>Your progress</h2><p>Your results are saved on this device, so you can pick up where you left off.</p></div></div><div class="grid"><article class="mini"><div class="tileicon">🏅</div><h3 id="completedCount">0</h3><p>Quizzes completed</p></article><article class="mini"><div class="tileicon">🎯</div><h3 id="bestScore">—</h3><p>Best score</p></article><article class="mini"><div class="tileicon">🧭</div><h3 id="topSubject">Not yet chosen</h3><p>Most explored subject</p></article></div><p class="notice">Progress is stored locally in this browser. It is not connected to an account and may not transfer to another device or browser.</p><button class="chip" id="clearProgress" type="button">Clear my saved progress</button></section>
-<section id="quiz"><div class="sectionhead"><div><span class="eyebrow">Learn by playing</span><h2>Quiz zone</h2><p>Choose a subject, answer questions and see your score.</p></div></div><div class="quizbox"><div class="quiztoolbar" id="quizTabs"><button class="chip active" data-category="Science">🔬 Science</button><button class="chip" data-category="History">🏛️ History</button><button class="chip" data-category="Geography">🌍 Geography</button><button class="chip" data-category="Animals">🐾 Animals</button><button class="chip" data-category="Technology">🤖 Technology</button><button class="chip" data-category="Mixed">✨ Mixed</button></div><div id="quizStart"><h3 id="quizWelcome">Ready for a science challenge?</h3><p style="color:var(--muted)">Questions, instant explanations and a score at the end. Just for fun.</p><button class="btn" id="startBtn">Start quiz →</button></div><div id="quizPlay" class="hidden"><div class="quiztop"><span id="questionCounter">Question 1</span><span id="score">Score: 0</span></div><div class="question" id="question"></div><div class="answers" id="answers"></div><div class="feedback" id="feedback" aria-live="polite"></div><div class="quizbottom"><span style="color:var(--muted);font-size:.85rem" id="hint">Choose one answer.</span><button class="btn hidden" id="nextBtn">Next question →</button></div></div><div id="quizEnd" class="hidden"><h3 id="resultTitle">Nice work!</h3><p id="resultText" style="color:var(--muted)"></p><button class="btn" id="againBtn">Play again ↻</button> <button class="btn secondary" id="changeBtn">Choose another topic</button></div></div></section>
+
 <section id="brain">
 <div class="sectionhead"><div><span class="eyebrow">A quick brain break</span><h2>Think outside the box</h2><p>Riddles to test your logic, imagination and attention.</p></div></div>
 <article class="mini">
@@ -150,17 +186,39 @@ section{scroll-margin-top:92px}.sectionhead{margin-bottom:25px}.sectionhead h2{f
         <h1 id="categoryTitle">Geography</h1>
         <p id="categoryDescription"></p>
         <div class="category-actions">
-          <button class="btn" id="categoryQuizBtn" type="button">Try a quiz <span aria-hidden="true">→</span></button>
-          <button class="btn secondary" id="categoryReturnBtn" type="button">Explore another subject</button>
+          <button class="btn secondary" id="categoryReturnBtn" type="button">← Explore other subjects</button>
         </div>
-        <p class="category-quiz-note">Quizzes are for discovery and practice. More structured lessons will grow here over time.</p>
+        <p class="category-quiz-note">Your subject, your learning space. Learn, practise and test what you know without leaving this page.</p>
       </div>
-      <div class="category-scene geography" id="categoryScene" role="img" aria-label="Illustration for this subject"></div>
+      <div class="category-scene geography" id="categoryScene" aria-hidden="true"></div>
     </div>
-    <section class="category-topics" aria-labelledby="topicHeading">
-      <h2 id="topicHeading">A few paths to follow</h2>
-      <p>Start with something that catches your attention.</p>
+    <nav class="room-nav" aria-label="Subject sections">
+      <button class="room-tab active" type="button" data-room="learn">📖 Learn</button>
+      <button class="room-tab" type="button" data-room="practice">✍️ Practice</button>
+      <button class="room-tab" type="button" data-room="quiz">🧠 Quizzes</button>
+      <button class="room-tab" type="button" data-room="challenge">🏆 Challenges</button>
+    </nav>
+    <section class="room-panel" id="learnPanel" aria-labelledby="topicHeading">
+      <h2 id="topicHeading">Explore this subject</h2>
+      <p>Choose a topic to open its learning guide.</p>
       <div class="topic-pills" id="categoryTopics"></div>
+      <article class="topic-detail" id="topicDetail" hidden aria-live="polite"></article>
+    </section>
+    <section class="room-panel" id="practicePanel" hidden>
+      <h2>Practice what you've learned</h2>
+      <p>Choose a topic in Learn first, then use a quiz to check your understanding. Your answers include explanations.</p>
+      <div class="practice-topic" id="practiceTopic"><strong>No topic selected yet</strong><span>Go to Learn and choose a topic to get started.</span></div>
+      <button class="btn" type="button" id="practiceStart">Start subject practice →</button>
+    </section>
+    <section class="room-panel" id="quizPanel" hidden>
+      <h2>Subject quizzes</h2>
+      <p>Test your knowledge with questions from this subject. Your results contribute to your progress.</p>
+      <div class="quizbox"><div id="quizStart"><h3 id="quizWelcome">Ready for a science challenge?</h3><p style="color:var(--muted)">Questions, instant explanations and a score at the end. Just for fun.</p><button class="btn" id="startBtn">Start quiz →</button></div><div id="quizPlay" class="hidden"><div class="quiztop"><span id="questionCounter">Question 1</span><span id="score">Score: 0</span></div><div class="question" id="question"></div><div class="answers" id="answers"></div><div class="feedback" id="feedback" aria-live="polite"></div><div class="quizbottom"><span style="color:var(--muted);font-size:.85rem" id="hint">Choose one answer.</span><button class="btn hidden" id="nextBtn">Next question →</button></div></div><div id="quizEnd" class="hidden"><h3 id="resultTitle">Nice work!</h3><p id="resultText" style="color:var(--muted)"></p><button class="btn" id="againBtn">Play again ↻</button> <button class="btn secondary" id="changeBtn">Choose another topic</button></div></div>
+    </section>
+    <section class="room-panel" id="challengePanel" hidden>
+      <h2>Challenge yourself</h2>
+      <p>Ready for a bigger test? Try the subject question set and see how much you can remember.</p>
+      <button class="btn" type="button" id="challengeStart">Start a challenge →</button>
     </section>
   </div>
 </div>
@@ -322,8 +380,8 @@ let progressData;
 try{progressData=JSON.parse(localStorage.getItem(progressKey)||'{"completed":0,"best":0,"subjects":{}}');if(!progressData||typeof progressData!=='object')throw new Error('Invalid progress');}catch(e){progressData={completed:0,best:0,subjects:{}};}
 function renderProgress(){$('completedCount').textContent=progressData.completed||0;$('bestScore').textContent=progressData.completed?`${progressData.best||0}%`:'—';const top=Object.entries(progressData.subjects||{}).sort((a,b)=>b[1]-a[1])[0];$('topSubject').textContent=top?top[0]:'Not yet chosen';}
 renderProgress();
-function setCategory(name){category=name;document.querySelectorAll('#quizTabs .chip').forEach(b=>b.classList.toggle('active',b.dataset.category===name));$('quizStart').classList.remove('hidden');$('quizPlay').classList.add('hidden');$('quizEnd').classList.add('hidden');$('quizWelcome').textContent=`Ready for a ${name.toLowerCase()} challenge?`;}
-document.querySelectorAll('#quizTabs .chip').forEach(b=>b.addEventListener('click',()=>setCategory(b.dataset.category)));
+function setCategory(name){category=name;$('quizStart').classList.remove('hidden');$('quizPlay').classList.add('hidden');$('quizEnd').classList.add('hidden');$('quizWelcome').textContent=`Ready for a ${name.toLowerCase()} challenge?`;}
+
 const categoryScreen=$('categoryScreen'),categoryScene=$('categoryScene');
 let categoryReturnY=0,currentRoom='Science';
 const categoryInfo={
@@ -334,18 +392,31 @@ const categoryInfo={
  Technology:{title:'Technology',kicker:'IMAGINE WHAT’S NEXT',description:'Understand the tools and ideas that shape modern life, from computers and communication to engineering and invention.',topics:['Computers','How the internet works','Robotics','Engineering','Inventions','Digital technology'],scene:'technology',search:'Technology'},
  Mixed:{title:'General knowledge',kicker:'A LITTLE OF EVERYTHING',description:'Take a path through surprising facts and fascinating questions from science, culture, nature, history and everyday life.',topics:['Amazing facts','Languages','The arts','Everyday science','World cultures','Puzzles & logic'],scene:'mixed',search:'Mixed'}
 };
-function openCategory(name){const info=categoryInfo[name]||categoryInfo.Science;currentRoom=name;categoryReturnY=window.scrollY;setCategory(name);$('categoryKicker').textContent=info.kicker;$('categoryTitle').textContent=info.title;$('categoryDescription').textContent=info.description;$('topicHeading').textContent='Explore '+info.title.toLowerCase();$('categoryTopics').innerHTML='';info.topics.forEach(topic=>{const span=document.createElement('span');span.className='topic-pill';span.textContent=topic;$('categoryTopics').appendChild(span);});categoryScene.className='category-scene '+info.scene;categoryScene.setAttribute('aria-label',info.title+' illustration');categoryScreen.hidden=false;document.body.style.overflow='hidden';$('categoryBack').focus();}
+const topicIntros={
+ 'Physics':'Physics explores matter, energy, motion and the forces that shape the universe.','Chemistry':'Chemistry studies what substances are made of, how their particles behave and how materials change.','Biology':'Biology is the study of living things, from tiny cells to entire ecosystems.','Space':'Space study looks at planets, stars, galaxies and the vast universe beyond Earth.','The human body':'Explore how the body is organised and how its systems work together to keep us alive.','Earth science':'Earth science explains our planet, including rocks, weather, oceans and the processes that shape the surface.',
+ 'Ancient civilizations':'Discover how early societies developed cities, governments, beliefs, trade and lasting inventions.','World history':'Explore major periods and connections that shaped societies across different regions of the world.','Historical people':'Learn about influential people and the choices, ideas and circumstances that shaped their times.','Inventions':'Discover how important inventions emerged and how they changed everyday life.','Culture & society':'Explore traditions, beliefs, institutions and the ways people organise communities.','Timelines':'Use timelines to understand when events happened and how historical periods connect.',
+ 'Countries & capitals':'Explore countries, their capitals, locations and the ways places are organised around the world.','Continents':'Learn about the continents and the different landscapes, climates and communities found across them.','Oceans & rivers':'Discover the major oceans and rivers and why water systems matter to life on Earth.','Landforms':'Explore mountains, valleys, plains, deserts and the natural processes that shape them.','Climate':'Understand long-term climate patterns and the factors that influence them.','Maps & navigation':'Learn how maps represent places and how directions, scale and symbols help us find our way.',
+ 'Mammals':'Explore the characteristics, diversity and habitats of mammals.','Birds':'Discover what makes birds unique, how they are adapted to different environments and how they live.','Ocean life':'Meet the diverse organisms that live in marine environments, from shallow reefs to the deep sea.','Reptiles & amphibians':'Compare these groups of animals and explore their life cycles and adaptations.','Habitats':'Learn how habitats provide food, shelter and the conditions living things need.','Animal behaviour':'Explore how animals communicate, find food, respond to their surroundings and interact.',
+ 'Computers':'Understand the main parts of computers and how hardware and software work together.','How the internet works':'Explore how devices connect, how information travels and what websites and servers do.','Robotics':'Discover how robots use sensors, software and mechanical parts to perform tasks.','Engineering':'Explore how people use science and design to solve practical problems.','Inventions':'Discover how new ideas become useful technologies and change everyday life.','Digital technology':'Learn about digital systems, data and the tools people use to create and share information.',
+ 'Amazing facts':'A collection of surprising facts that can lead to bigger questions about the world.','Languages':'Explore how languages work, how they change and how people communicate across cultures.','The arts':'Discover creative forms of expression, including visual art, music, theatre and design.','Everyday science':'Find the science behind familiar things, from light and sound to food and materials.','World cultures':'Explore the variety of traditions, histories, languages and ways of life around the world.','Puzzles & logic':'Practice careful thinking by spotting patterns, testing ideas and solving problems.'
+};
+let selectedTopic='';
+function showRoom(name){document.querySelectorAll('.room-tab').forEach(b=>b.classList.toggle('active',b.dataset.room===name));['learn','practice','quiz','challenge'].forEach(n=>{$(n+'Panel').hidden=n!==name;});}
+document.querySelectorAll('.room-tab').forEach(b=>b.addEventListener('click',()=>showRoom(b.dataset.room)));
+function openTopic(topic){const info=categoryInfo[currentRoom];selectedTopic=topic;const intro=topicIntros[topic]||('Explore the main ideas, vocabulary and examples connected with '+topic+'.');const detail=$('topicDetail');detail.innerHTML='';const kicker=document.createElement('span');kicker.className='eyebrow';kicker.textContent=info.title.toUpperCase()+' · LEARNING GUIDE';const heading=document.createElement('h3');heading.textContent=topic;const paragraph=document.createElement('p');paragraph.textContent=intro;const sub=document.createElement('strong');sub.textContent='Your learning path';const list=document.createElement('ul');['Start with the key ideas and important vocabulary','Connect this topic to the wider subject','Use questions to check what you understand'];list.forEach?.(()=>{});['Start with the key ideas and important vocabulary','Connect this topic to the wider subject','Use questions to check what you understand'].forEach(t=>{const li=document.createElement('li');li.textContent=t;list.appendChild(li);});const actions=document.createElement('div');actions.className='topic-actions';const practice=document.createElement('button');practice.className='btn';practice.type='button';practice.textContent='Practise this subject →';practice.addEventListener('click',()=>{showRoom('practice');$('practiceTopic').innerHTML='';const strong=document.createElement('strong');strong.textContent=topic;const span=document.createElement('span');span.textContent='Your selected topic is ready. Start the subject questions to check your understanding.';$('practiceTopic').append(strong,span);});const quiz=document.createElement('button');quiz.className='btn secondary';quiz.type='button';quiz.textContent='Go to subject quizzes →';quiz.addEventListener('click',()=>{showRoom('quiz');});actions.append(practice,quiz);detail.append(kicker,heading,paragraph,sub,list,actions);detail.hidden=false;document.querySelectorAll('.topic-pill').forEach(b=>b.setAttribute('aria-pressed',String(b.textContent.replace('→','').trim()===topic)));detail.scrollIntoView({behavior:'smooth',block:'nearest'});}
+function openCategory(name){const info=categoryInfo[name]||categoryInfo.Science;currentRoom=name;categoryReturnY=window.scrollY;setCategory(name);$('categoryKicker').textContent=info.kicker;$('categoryTitle').textContent=info.title;$('categoryDescription').textContent=info.description;$('topicHeading').textContent='Explore '+info.title.toLowerCase();$('categoryTopics').innerHTML='';$('topicDetail').hidden=true;selectedTopic='';$('practiceTopic').innerHTML='<strong>No topic selected yet</strong><span>Go to Learn and choose a topic to get started.</span>';info.topics.forEach(topic=>{const button=document.createElement('button');button.type='button';button.className='topic-pill';button.textContent=topic;button.setAttribute('aria-pressed','false');button.addEventListener('click',()=>openTopic(topic));$('categoryTopics').appendChild(button);});categoryScene.className='category-scene '+info.scene;showRoom('learn');categoryScreen.hidden=false;document.body.style.overflow='hidden';$('categoryBack').focus();}
 function closeCategory(){categoryScreen.hidden=true;document.body.style.overflow='';window.scrollTo({top:categoryReturnY,behavior:'auto'});}
 document.querySelectorAll('[data-quiz]').forEach(card=>card.addEventListener('click',event=>{event.preventDefault();openCategory(card.dataset.quiz);}));
 $('categoryBack').addEventListener('click',closeCategory);$('categoryReturnBtn').addEventListener('click',closeCategory);
-$('categoryQuizBtn').addEventListener('click',()=>{setCategory(currentRoom);closeCategory();$('quiz').scrollIntoView({behavior:'smooth',block:'start'});});
+$('practiceStart').addEventListener('click',()=>{showRoom('quiz');start();});
+$('challengeStart').addEventListener('click',()=>{showRoom('quiz');start();});
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&!categoryScreen.hidden)closeCategory();});
 function showQuestion(){locked=false;const item=quizData[category][index];$('questionCounter').textContent=`Question ${index+1} of ${quizData[category].length}`;$('score').textContent=`Score: ${points}`;$('question').textContent=item[0];$('feedback').textContent='';$('hint').textContent='Choose one answer.';$('nextBtn').classList.add('hidden');$('answers').innerHTML='';item[1].forEach((answer,i)=>{const b=document.createElement('button');b.className='answer';b.textContent=answer;b.addEventListener('click',()=>choose(i,b));$('answers').appendChild(b);});}
 function choose(choice,button){if(locked)return;locked=true;const item=quizData[category][index],buttons=[...$('answers').children];buttons.forEach((b,i)=>{b.disabled=true;if(i===item[2])b.classList.add('correct');});if(choice===item[2]){$('feedback').textContent='✓ Correct! '+item[3];points++;}else{button.classList.add('wrong');$('feedback').textContent='Not quite. '+item[3];}$('score').textContent=`Score: ${points}`;$('nextBtn').textContent=index===quizData[category].length-1?'See results →':'Next question →';$('nextBtn').classList.remove('hidden');}
 function start(){index=0;points=0;$('quizStart').classList.add('hidden');$('quizEnd').classList.add('hidden');$('quizPlay').classList.remove('hidden');showQuestion();}
 $('startBtn').addEventListener('click',start);
 $('nextBtn').addEventListener('click',()=>{index++;if(index<quizData[category].length){showQuestion();return;}$('quizPlay').classList.add('hidden');$('quizEnd').classList.remove('hidden');const total=quizData[category].length,percent=Math.round(points/total*100);$('resultTitle').textContent=points===total?'Perfect score! ✨':points>=Math.ceil(total*.6)?'Great exploring! ✨':'Every answer teaches you something!';$('resultText').textContent=`You got ${points} out of ${total} correct in ${category}. Keep being curious!`;progressData.completed=(progressData.completed||0)+1;progressData.best=Math.max(progressData.best||0,percent);progressData.subjects=progressData.subjects||{};progressData.subjects[category]=(progressData.subjects[category]||0)+1;try{localStorage.setItem(progressKey,JSON.stringify(progressData));}catch(e){console.warn('Could not save quiz progress',e);}renderProgress();});
-$('againBtn').addEventListener('click',start);$('changeBtn').addEventListener('click',()=>{$('quizEnd').classList.add('hidden');$('quizStart').classList.remove('hidden');});
+$('againBtn').addEventListener('click',start);$('changeBtn').addEventListener('click',()=>{ $('quizEnd').classList.add('hidden');$('quizStart').classList.remove('hidden');showRoom('learn');});
 $('clearProgress').addEventListener('click',()=>{if(confirm('Clear all Curioza quiz progress saved in this browser?')){progressData={completed:0,best:0,subjects:{}};localStorage.removeItem(progressKey);renderProgress();}});
 $('topicSearch').addEventListener('input',e=>{const q=e.target.value.trim().toLowerCase();let shown=0;document.querySelectorAll('#topicGrid .tile').forEach(card=>{const match=(card.dataset.search+' '+card.textContent).toLowerCase().includes(q);card.classList.toggle('hidden',!match);if(match)shown++;});$('noTopics').classList.toggle('hidden',shown!==0);});
 </script></body></html>
